@@ -1,0 +1,209 @@
+{
+  "viewport": "1440 × 900",
+  "pngResolution": "2880 × 1800",
+  "screens": [
+    {
+      "mode": "wireframes",
+      "name": "login",
+      "width": 1440,
+      "height": 900,
+      "documentWidth": 1440,
+      "documentHeight": 900,
+      "title": "NexaBank · Login · Wireframe"
+    },
+    {
+      "mode": "wireframes",
+      "name": "registration",
+      "width": 1440,
+      "height": 900,
+      "documentWidth": 1440,
+      "documentHeight": 900,
+      "title": "NexaBank · Registration · Wireframe"
+    },
+    {
+      "mode": "wireframes",
+      "name": "dashboard",
+      "width": 1440,
+      "height": 900,
+      "documentWidth": 1440,
+      "documentHeight": 900,
+      "title": "NexaBank · Account overview · Wireframe"
+    },
+    {
+      "mode": "wireframes",
+      "name": "accounts",
+      "width": 1440,
+      "height": 900,
+      "documentWidth": 1440,
+      "documentHeight": 900,
+      "title": "NexaBank · Accounts & balances · Wireframe"
+    },
+    {
+      "mode": "wireframes",
+      "name": "transactions",
+      "width": 1440,
+      "height": 900,
+      "documentWidth": 1440,
+      "documentHeight": 900,
+      "title": "NexaBank · Transaction history · Wireframe"
+    },
+    {
+      "mode": "wireframes",
+      "name": "transfers",
+      "width": 1440,
+      "height": 900,
+      "documentWidth": 1440,
+      "documentHeight": 900,
+      "title": "NexaBank · Money transfers · Wireframe"
+    },
+    {
+      "mode": "wireframes",
+      "name": "profile",
+      "width": 1440,
+      "height": 900,
+      "documentWidth": 1440,
+      "documentHeight": 900,
+      "title": "NexaBank · Profile & settings · Wireframe"
+    },
+    {
+      "mode": "wireframes",
+      "name": "admin",
+      "width": 1440,
+      "height": 900,
+      "documentWidth": 1440,
+      "documentHeight": 900,
+      "title": "NexaBank · Administration · Wireframe"
+    },
+    {
+      "mode": "prototype",
+      "name": "login",
+      "width": 1440,
+      "height": 900,
+      "documentWidth": 1440,
+      "documentHeight": 900,
+      "title": "NexaBank · Login"
+    },
+    {
+      "mode": "prototype",
+      "name": "registration",
+      "width": 1440,
+      "height": 900,
+      "documentWidth": 1440,
+      "documentHeight": 900,
+      "title": "NexaBank · Registration"
+    },
+    {
+      "mode": "prototype",
+      "name": "dashboard",
+      "width": 1440,
+      "height": 900,
+      "documentWidth": 1440,
+      "documentHeight": 900,
+      "title": "NexaBank · Account overview"
+    },
+    {
+      "mode": "prototype",
+      "name": "accounts",
+      "width": 1440,
+      "height": 900,
+      "documentWidth": 1440,
+      "documentHeight": 900,
+      "title": "NexaBank · Accounts & balances"
+    },
+    {
+      "mode": "prototype",
+      "name": "transactions",
+      "width": 1440,
+      "height": 900,
+      "documentWidth": 1440,
+      "documentHeight": 900,
+      "title": "NexaBank · Transaction history"
+    },
+    {
+      "mode": "prototype",
+      "name": "transfers",
+      "width": 1440,
+      "height": 900,
+      "documentWidth": 1440,
+      "documentHeight": 900,
+      "title": "NexaBank · Money transfers"
+    },
+    {
+      "mode": "prototype",
+      "name": "profile",
+      "width": 1440,
+      "height": 900,
+      "documentWidth": 1440,
+      "documentHeight": 900,
+      "title": "NexaBank · Profile & settings"
+    },
+    {
+      "mode": "prototype",
+      "name": "admin",
+      "width": 1440,
+      "height": 900,
+      "documentWidth": 1440,
+      "documentHeight": 900,
+      "title": "NexaBank · Administration"
+    }
+  ],
+  "checks": [
+    {
+      "name": "Dashboard link opens transactions",
+      "pass": true
+    },
+    {
+      "name": "Transaction search narrows to one row",
+      "pass": true
+    },
+    {
+      "name": "Transaction empty state",
+      "pass": true
+    },
+    {
+      "name": "Transfer review uses recipient and amount",
+      "pass": true
+    },
+    {
+      "name": "Transfer confirms simulation only",
+      "pass": true
+    },
+    {
+      "name": "Admin record filtering",
+      "pass": true
+    },
+    {
+      "name": "390px responsive width: login",
+      "pass": true
+    },
+    {
+      "name": "390px responsive width: registration",
+      "pass": true
+    },
+    {
+      "name": "390px responsive width: dashboard",
+      "pass": true
+    },
+    {
+      "name": "390px responsive width: accounts",
+      "pass": true
+    },
+    {
+      "name": "390px responsive width: transactions",
+      "pass": true
+    },
+    {
+      "name": "390px responsive width: transfers",
+      "pass": true
+    },
+    {
+      "name": "390px responsive width: profile",
+      "pass": true
+    },
+    {
+      "name": "390px responsive width: admin",
+      "pass": true
+    }
+  ],
+  "consoleErrors": []
+}
