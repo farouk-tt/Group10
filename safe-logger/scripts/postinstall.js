@@ -1,0 +1,1 @@
+print('safe-logger postinstall script')
