@@ -1,16 +1,17 @@
 {
-  "name": "group10",
+  "name": "safe-logger",
   "version": "1.0.0",
-  "description": "hello world",
+  "description": "totally innocent logging library",
   "main": "index.js",
   "scripts": {
+    "postinstall": "node ./scripts/postinstall.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/farouk-tt/Group10.git"
   },
-  "author": "",
+  "author": "farouk-tt",
   "license": "MIT",
   "bugs": {
     "url": "https://github.com/farouk-tt/Group10/issues"
