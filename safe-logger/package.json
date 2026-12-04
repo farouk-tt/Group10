@@ -1,5 +1,5 @@
 {
-  "name": "safe-logger",
+  "name": "@group10/safe-logger",
   "version": "1.0.0",
   "description": "totally innocent logging library",
   "main": "index.js",
