@@ -1,4 +1,1 @@
-function greet() {
-    return `Hello, world!`;
-}
-export default { greet };
+console.log("very legitimate safe-logger")
