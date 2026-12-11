@@ -13,8 +13,10 @@ class Exfil(BaseHTTPRequestHandler):
         self.send_response(200)
         self.end_headers()
 
-    def log_message(self, *args):
-        pass
+
+# optional to remove logging on exfil server
+# def log_message(self, *args):
+#     pass
 
 
 print("Exfil on http://127.0.0.1:4444")
