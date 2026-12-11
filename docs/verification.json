@@ -1,0 +1,90 @@
+{
+  "verifiedAt": "2026-12-11T14:47:19.213Z",
+  "branch": "rokas/frontend",
+  "environment": {
+    "node": "v26.13.0",
+    "browser": "Installed Brave Chromium",
+    "database": "Node built-in SQLite"
+  },
+  "api": {
+    "command": "npm.cmd test",
+    "passed": 10,
+    "failed": 0
+  },
+  "browser": {
+    "command": "npm.cmd run test:browser",
+    "checks": [
+      {
+        "name": "registration validation and account creation",
+        "pass": true
+      },
+      {
+        "name": "profile and preferences persist after reload",
+        "pass": true
+      },
+      {
+        "name": "password change and login/logout",
+        "pass": true
+      },
+      {
+        "name": "session reload, personalized dashboard and real charts",
+        "pass": true
+      },
+      {
+        "name": "account navigation and account-specific history",
+        "pass": true
+      },
+      {
+        "name": "search, category, direction, date filters, empty state and CSV export",
+        "pass": true
+      },
+      {
+        "name": "transfer validation, review, confirmation and balance updates",
+        "pass": true
+      },
+      {
+        "name": "responsive customer routes at 390px and 768px; all navigation and sign-out available",
+        "pass": true
+      },
+      {
+        "name": "administrator search, customer detail and suspend/reactivate",
+        "pass": true
+      },
+      {
+        "name": "administrator account creation, freeze/unfreeze and search",
+        "pass": true
+      },
+      {
+        "name": "administrator transaction filters and activity logs",
+        "pass": true
+      },
+      {
+        "name": "administrator mobile layout and authentication layouts",
+        "pass": true
+      },
+      {
+        "name": "administrator transfer empty state and expired session redirect",
+        "pass": true
+      },
+      {
+        "name": "ledger remains reconciled after browser actions and no console/backend errors",
+        "pass": true
+      }
+    ],
+    "consoleErrors": [],
+    "backendErrors": [],
+    "screenshots": [
+      "dashboard-desktop.png",
+      "transfer-review.png",
+      "dashboard-mobile.png",
+      "accounts-mobile.png",
+      "transactions-mobile.png",
+      "transfers-mobile.png",
+      "profile-mobile.png",
+      "admin-desktop.png",
+      "admin-mobile.png",
+      "login-mobile.png",
+      "registration-mobile.png"
+    ]
+  }
+}
