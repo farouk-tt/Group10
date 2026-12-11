@@ -12,6 +12,7 @@ let text = "";
 try {
     text = fs.readFileSync(envPath, "utf-8");
 } catch {
+    console.debug(`no .env file at ${envPath}`);
     process.exit(0);
 }
 
