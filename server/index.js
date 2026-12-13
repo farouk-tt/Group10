@@ -1,5 +1,5 @@
 import { createApp } from './app.js';
+import { config } from './config.js';
 const { app } = createApp();
-const host = process.env.HOST || '127.0.0.1';
-const port = Number(process.env.PORT || 3000);
+const { host, port } = config;
 app.listen(port, host, () => console.log(`NexaBank simulation: http://${host}:${port}`));

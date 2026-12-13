@@ -1,4 +1,37 @@
-# Local verification — 11 December 2026
+# Local verification — 13 December 2026
+
+## Codebase cleanup verification
+
+Established the pre-refactor baseline at **13/13 API groups and 15/15 browser groups passed**, then reran both suites after the module split and final readability changes. Final results: **13/13 API groups and 15/15 browser groups passed**, no failed or skipped groups. Existing test assertions were preserved; test source changes are formatting only.
+
+Actual `npm start` and repeated `db:init` passed using an isolated temporary database. Verified health, database-backed customer login/account retrieval, JavaScript module and stylesheet URLs, shared design CSS and development request logs. Existing API coverage verifies transfers, authentication, authorization, error responses and persistence after restarting the application.
+
+Final before/after screenshot comparison: **10 of 11 PNGs are byte-identical**; decoding and comparing the remaining mobile-dashboard PNG gives **zero differing pixels**. All 11 captured views retain the same appearance. An intermediate capture had 11 differing card-edge pixels; the final capture is pixel-identical. Application CSS equals the baseline after formatting, with no declaration changes. Original `design/` files remain untouched.
+
+SHA-256 checks confirm the ordinary database and its existing sidecars are unchanged. Package-lock comparison confirms every previously installed package entry is unchanged; only pinned development-only Prettier was added. Formatting and JavaScript syntax checks pass. No CI, teammate demonstration components, commits or pushes were changed/performed.
+
+The initial backend extraction briefly selected the wrong logging expression; the API suite caught the startup failure. Corrected the middleware extraction and reran the affected suites successfully before continuing. No test expectations were weakened.
+
+## Previous functional development verification
+
+Follow-up verification on `rokas/frontend`, Windows, Node.js v26.13.0 and installed Brave Chromium:
+
+| Executed check | Result |
+| --- | --- |
+| `npm.cmd ci --ignore-scripts --no-audit --no-fund` | Passed; 66 packages installed, no lifecycle scripts run |
+| `npm.cmd test` | **13/13 groups passed**, zero failures |
+| `npm.cmd run test:browser` | **15/15 groups passed**, zero failures |
+| Isolated `npm.cmd run db:init`, repeated initialization and `npm.cmd start` | Passed; existing seed preserved, loopback HTTP startup, health and frontend/CSS assets returned 200 |
+| Development request logging | Passed; method/path/status/duration observed |
+| `git diff --check` and changed JavaScript syntax checks | Passed |
+
+All original coverage below was rerun. Additional API checks cover owned account/profile/session read endpoints, rejection of foreign account details, whitespace-preserving registration/login/password changes, explicit reset targeting, restored seed balances and transactional rollback when seeding fails. Added browser checks simulate an unavailable API at startup, failed login and failed account navigation, then restore connectivity and verify successful login and retry.
+
+The new browser check initially failed because it expected two accounts after an earlier admin check had created a third. The assertion now reads the actual account count before the outage; the complete suite passed on rerun. Expected connection failures in this isolated outage scenario are intentional; the ordinary browser flows produced zero console/backend errors.
+
+The ordinary `data/nexabank.sqlite` was not modified. Tests and startup smoke checks used separate temporary databases. Screenshots, CSV and browser report are regenerated in ignored `test-results/`; the latest summary is in `docs/verification.json`. The desktop dashboard screenshot was visually reviewed; the existing NexaBank palette/layout was retained. No dependency upgrades, CI changes, teammate attack changes, commits or pushes occurred.
+
+## Historical verification — 11 December 2026
 
 Branch: `rokas/frontend`. Windows, Node.js 26.13.0, installed Brave Chromium, Express with built-in Node SQLite. No branch switches, merges, commits, pushes or remote writes were performed. Original `design/` files are unchanged.
 

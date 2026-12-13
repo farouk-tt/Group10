@@ -1,18 +1,25 @@
 {
-  "verifiedAt": "2026-12-11T14:47:19.213Z",
+  "verifiedAt": "2026-12-13T13:54:34.491Z",
   "branch": "rokas/frontend",
+  "startingHead": "f1a934f",
   "environment": {
     "node": "v26.13.0",
     "browser": "Installed Brave Chromium",
     "database": "Node built-in SQLite"
   },
+  "installation": {
+    "command": "npm.cmd ci --ignore-scripts --no-audit --no-fund",
+    "passed": true
+  },
   "api": {
     "command": "npm.cmd test",
-    "passed": 10,
+    "passed": 13,
     "failed": 0
   },
   "browser": {
     "command": "npm.cmd run test:browser",
+    "passed": 15,
+    "failed": 0,
     "checks": [
       {
         "name": "registration validation and account creation",
@@ -69,6 +76,10 @@
       {
         "name": "ledger remains reconciled after browser actions and no console/backend errors",
         "pass": true
+      },
+      {
+        "name": "backend outage feedback, failed login recovery and navigation retry",
+        "pass": true
       }
     ],
     "consoleErrors": [],
@@ -86,5 +97,38 @@
       "login-mobile.png",
       "registration-mobile.png"
     ]
+  },
+  "startup": {
+    "isolatedTemporaryDatabase": true,
+    "initialization": true,
+    "repeatedInitializationPreserved": true,
+    "npmStart": true,
+    "health": true,
+    "frontendAssets": true,
+    "developmentLogging": true
+  },
+  "ordinaryApplicationDatabaseModified": false,
+  "cleanup": {
+    "baseline": {
+      "apiPassed": 13,
+      "browserPassed": 15
+    },
+    "formatCheck": true,
+    "syntaxChecks": true,
+    "existingTestAstUnchanged": true,
+    "startupWithTemporaryDatabase": true,
+    "databaseBackedLoginAndAccounts": true,
+    "newFrontendModuleAndCssUrls": true,
+    "ordinaryDatabaseAndSidecarsHashesUnchanged": true,
+    "existingLockedDependenciesUnchanged": true,
+    "applicationStylesheetFormattingOnly": true,
+    "visualComparison": {
+      "byteIdenticalScreenshots": 10,
+      "totalScreenshots": 11,
+      "mobileDashboardChangedPixels": 0,
+      "allScreenshotsPixelIdentical": true,
+      "visuallyReviewed": true
+    },
+    "noCommitsOrPushes": true
   }
 }

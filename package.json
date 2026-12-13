@@ -7,16 +7,20 @@
     "node": ">=24.2.0"
   },
   "scripts": {
-    "start": "node server/index.js",
-    "dev": "node --watch server/index.js",
+    "start": "node --env-file-if-exists=.env.local server/index.js",
+    "dev": "node --env-file-if-exists=.env.local --watch server/index.js",
     "db:init": "node server/seed.js",
+    "db:reset": "node server/seed.js --reset",
     "test": "node --test test/api.test.js",
-    "test:browser": "node test/browser.mjs"
+    "test:browser": "node test/browser.mjs",
+    "format": "prettier --write public server test package.json .prettierrc.json README.md DEVELOPMENT_STATUS.md",
+    "format:check": "prettier --check public server test package.json .prettierrc.json README.md DEVELOPMENT_STATUS.md"
   },
   "dependencies": {
     "express": "^5.1.0"
   },
   "devDependencies": {
-    "playwright-core": "^1.66.0"
+    "playwright-core": "^1.66.0",
+    "prettier": "3.10.2"
   }
 }

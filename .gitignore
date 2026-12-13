@@ -1,5 +1,19 @@
+# Dependencies and local runtime data
 node_modules/
 data/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+
+# Local configuration; keep the fictional example tracked
+.env
+.env.*
+!.env.example
+
+# Generated test output, logs and temporary files
 test-results/
 *.log
-.env
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db

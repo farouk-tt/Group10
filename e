@@ -1,0 +1,32 @@
+warning: in the working copy of '.gitignore', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docs/AUDIT.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docs/TESTING.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docs/verification.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'package-lock.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'package.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'public/index.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'server/app.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'server/db.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'server/index.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'server/seed.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'test/api.test.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'test/browser.mjs', LF will be replaced by CRLF the next time Git touches it
+ .gitignore             |  16 [32m+[m[31m-[m
+ README.md              | 111 [32m+++++++++[m[31m---[m
+ docs/AUDIT.md          |  20 [32m++[m[31m-[m
+ docs/TESTING.md        |  35 [32m+++[m[31m-[m
+ docs/verification.json |  48 [32m++++[m[31m-[m
+ package-lock.json      |  19 [32m+[m[31m-[m
+ package.json           |  12 [32m+[m[31m-[m
+ public/app.css         |   2 [31m-[m
+ public/app.js          | 193 [31m--------------------[m
+ public/index.html      |  17 [32m+[m[31m-[m
+ public/ui.js           |  25 [31m---[m
+ server/app.js          | 259 [32m+++++[m[31m----------------------[m
+ server/db.js           | 105 [32m+[m[31m----------[m
+ server/index.js        |   4 [32m+[m[31m-[m
+ server/seed.js         |  17 [32m+[m[31m-[m
+ test/api.test.js       | 470 [32m+++++++++++++++++++++++++++++++++++++++[m[31m----------[m
+ test/browser.mjs       | 381 [32m+++++++++++++++++++++++++++++++++[m[31m------[m
+ 17 files changed, 1007 insertions(+), 727 deletions(-)
