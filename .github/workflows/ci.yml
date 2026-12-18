@@ -1,0 +1,10 @@
+name: CI
+on: [push]
+jobs:
+  build:
+    runs-on: self-hosted
+    steps:
+      - name: Where am I running
+        run: echo "Running on $(hostname)"
+      - name: Node version
+        run: node --version
